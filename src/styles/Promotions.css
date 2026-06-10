@@ -1,0 +1,119 @@
+/* Importar fuentes Google */
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script&family=Montserrat:wght@400;700;900&display=swap");
+
+.promotions-section {
+  width: 90vw;
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 2.5rem 1rem;
+  background: linear-gradient(135deg, #f4e2d8, #cbb09c);
+  border-radius: 1.25rem; /* 20px */
+  box-shadow: 0 10px 30px rgba(139, 69, 19, 0.3);
+  font-family: "Montserrat", sans-serif;
+  color: #5a3e1b;
+  text-align: center;
+}
+
+.promotions-section h2 {
+  font-size: 4rem;
+  margin-bottom: 3rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
+  font-family: "Dancing Script", cursive;
+}
+
+/* Usar Bootstrap utilities for flex & spacing */
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  scroll-behavior: smooth;
+}
+
+.promo-card {
+  flex: 0 0 380px;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  background-color: #fffef9;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border: 3px solid #f8b500;
+}
+
+.promo-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 40px rgba(248, 181, 0, 0.6);
+  border-color: #ffc107;
+}
+
+.promo-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-bottom: 3px solid #f8b500;
+  filter: drop-shadow(0 5px 5px rgba(248, 181, 0, 0.4));
+  transition: filter 0.3s ease;
+  border-radius: 0 0 1.25rem 1.25rem;
+}
+
+.promo-card:hover img {
+  filter: drop-shadow(0 8px 8px rgba(255, 193, 7, 0.7));
+}
+
+.promo-text {
+  padding: 1.25rem 1.5rem;
+  font-size: 1.125rem;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 0 0 1.25rem 1.25rem;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.promo-text h3 {
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+  font-family: "Dancing Script", cursive;
+  color: #a66f00;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px rgba(255, 193, 7, 0.4);
+}
+
+.promo-text p {
+  color: #6a4b00;
+  line-height: 1.5;
+  margin-bottom: 0.625rem;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .promotions-section {
+    width: 95vw;
+    padding: 1.5rem 0.75rem;
+  }
+
+  .promotions-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+  }
+
+  .promo-card {
+    flex: 0 0 300px;
+  }
+
+  .promo-card img {
+    height: 250px;
+  }
+
+  .promo-text h3 {
+    font-size: 1.5rem;
+  }
+
+  .promo-text p {
+    font-size: 0.95rem;
+  }
+}

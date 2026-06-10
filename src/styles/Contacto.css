@@ -1,0 +1,27 @@
+/* src/styles/Contacto.css */
+
+.contacto-main {
+  padding-top: 200px; /* Evita que lo tape el header */
+  font-family: "Playfair Display", serif;
+  color: #4a2c19;
+}
+
+.contacto-title {
+  color: #8b5e3c;
+}
+
+.redes-sociales img {
+  width: 60px;
+  height: 60px;
+  margin: 0 15px;
+  transition: transform 0.3s ease;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.redes-sociales img:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}

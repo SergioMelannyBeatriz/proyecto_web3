@@ -1,0 +1,105 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script&family=Montserrat:wght@400;700&display=swap");
+
+.menu-section {
+  background-color: #d7c1a8;
+  padding-bottom: 40px; /* Puedes reducir si quieres */
+  margin-top: 0; /* Quitamos margen superior para pegarse a Hero */
+}
+
+.menu-title {
+  font-size: 3rem;
+  text-align: center;
+  margin: 10px 0 15px; /* Márgenes más compactos */
+  color: #5a3e1b;
+  font-family: "Dancing Script", cursive;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.menu-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 20px 0;
+  background: #f8f0e3;
+  border-radius: 15px;
+  max-width: 1200px;
+  margin: 20px auto;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item {
+  perspective: 1000px;
+  width: 140px;
+  height: 140px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  outline-offset: 4px; /* mejora foco accesibilidad */
+}
+
+.menu-item-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.6s ease;
+  border-radius: 15px;
+}
+
+.menu-item:hover .menu-item-inner,
+.menu-item:focus .menu-item-inner {
+  transform: rotateY(180deg);
+}
+
+.menu-item.active {
+  border: 3px solid #f8b500;
+  box-shadow: 0 10px 30px rgba(248, 181, 0, 0.6);
+}
+
+.menu-front,
+.menu-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  backface-visibility: hidden;
+  overflow: hidden;
+  user-select: none;
+}
+
+.menu-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
+  transition: filter 0.3s ease;
+}
+
+.menu-item:hover .menu-front img,   
+.menu-item:focus .menu-front img,
+.menu-item.active .menu-front img {
+  filter: brightness(70%);
+}
+
+.menu-back {
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  transform: rotateY(180deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Dancing Script", cursive;
+  font-size: 1.2rem;
+  padding: 10px;
+  text-align: center;
+}
+
+.content-section {
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  color: #5a3e1b;
+}

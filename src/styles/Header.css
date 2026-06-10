@@ -1,0 +1,141 @@
+/* Import Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Bilbo+Swash+Caps&family=Playfair+Display&family=Montserrat:wght@400;700&display=swap");
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Navbar */
+.custom-navbar {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  transition: background-color 0.3s ease;
+}
+
+.custom-navbar .navbar-nav .nav-link,
+.custom-navbar .nav-link.dropdown-toggle {
+  color: #6f4e37 !important; /* Marrón café */
+  font-weight: 600;
+  font-size: 1.4rem; /* Tamaño aumentado */
+  padding: 0.5rem 1.2rem;
+  transition: color 0.3s ease;
+  background-color: transparent !important;
+}
+
+.custom-navbar .navbar-nav .nav-link:hover,
+.custom-navbar .navbar-nav .nav-link:focus,
+.custom-navbar .nav-link.dropdown-toggle:hover,
+.custom-navbar .nav-link.dropdown-toggle:focus {
+  color: #a67c52 !important; /* Marrón claro */
+  text-decoration: none;
+  background-color: transparent !important;
+}
+
+/* Dropdown menu items */
+.custom-navbar .dropdown-menu {
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 0.25rem;
+  font-family: "Playfair Display", serif;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.custom-navbar .dropdown-menu .dropdown-item {
+  font-size: 1.2rem; /* Tamaño aumentado */
+  color: #6f4e37;
+  font-weight: 500;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.custom-navbar .dropdown-menu .dropdown-item:hover,
+.custom-navbar .dropdown-menu .dropdown-item:focus {
+  background-color: #f4e1c1;
+  color: #a67c52;
+}
+
+/* Logo */
+.logo-text {
+  font-family: "Bilbo Swash Caps", cursive;
+  font-size: 2.2rem; /* Un poco más grande */
+  color: #8b5e3c; /* Marrón oscuro */
+  user-select: none;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Search input styles (no se usa pero lo dejo para referencia) */
+.search-input {
+  border-radius: 20px 0 0 20px !important;
+  border: none !important;
+  padding: 8px 15px !important;
+  font-size: 1.1rem !important; /* Más grande */
+  font-family: "Playfair Display", serif;
+  max-width: 250px;
+  color: #5a3e1b !important; /* Marrón oscuro */
+  background-color: transparent !important; /* Sin fondo */
+}
+
+/* Botones de autenticación (Regístrate e Inicio de sesión) */
+.btn-auth {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+  padding: 0.4rem 1.2rem;
+  border-radius: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.btn-auth:hover,
+.btn-auth:focus {
+  background-color: #d97428 !important; /* naranja terracota */
+  color: #fff !important;
+  border-color: #d97428 !important;
+  box-shadow: 0 0 8px #d97428;
+  outline: none;
+}
+
+/* Botón search (si lo usas en otro lado) */
+.btn-search {
+  border-radius: 0 20px 20px 0 !important;
+  background-color: transparent !important; /* Sin fondo */
+  color: #d97428 !important; /* Naranja terracota */
+  font-weight: 700;
+  font-size: 1.1rem; /* Más grande */
+  border: 2px solid #d97428 !important;
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-search:hover,
+.btn-search:focus {
+  background-color: transparent !important;
+  color: #b25f21 !important;
+  border-color: #b25f21 !important;
+  cursor: pointer;
+  box-shadow: none !important;
+  outline: none;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .custom-navbar .navbar-nav .nav-link,
+  .custom-navbar .nav-link.dropdown-toggle {
+    font-size: 1.2rem;
+    padding: 0.5rem 0.8rem;
+  }
+
+  .custom-navbar .dropdown-menu .dropdown-item {
+    font-size: 1.1rem;
+  }
+
+  .btn-auth {
+    font-size: 1.1rem;
+    padding: 0.3rem 1rem;
+  }
+
+  .btn-search {
+    font-size: 1rem;
+  }
+}

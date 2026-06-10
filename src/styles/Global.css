@@ -1,0 +1,88 @@
+/* Empanadas.css */
+
+/* Fuente para títulos */
+h1 {
+  font-family: "Dancing Script", cursive;
+  color: #5a3e1b;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Cards */
+.card {
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  height: 100%; /* hace que el card tome toda la altura disponible */
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Imagen dentro de la card */
+.card-img-top {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Cuerpo del card */
+.card-body {
+  flex: 1 1 auto; /* Permite que el body crezca */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Distribuye el contenido y mantiene el botón abajo */
+}
+
+/* Título del producto */
+.card-title {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #4b2e1e;
+}
+
+/* Descripción */
+.card-text {
+  font-size: 0.95rem;
+  color: #6f5840;
+  margin-bottom: 1rem; /* agrega un poco de espacio para separar del footer */
+}
+
+/* Precio */
+.text-primary {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #d17f00 !important;
+}
+
+/* Botón Ver Más */
+.btn-warning {
+  background-color: #d17f00;
+  border: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btn-warning:hover {
+  background-color: #b66d00;
+  color: white;
+  box-shadow: 0 0 8px rgba(182, 109, 0, 0.7);
+}
+
+/* Contenedor general */
+.container {
+  font-family: "Montserrat", sans-serif;
+  background-color: #f8f0e3;
+  padding: 40px 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(215, 193, 168, 0.3);
+}
+
+/* Espacio entre filas de cards */
+.row.g-4 {
+  margin-top: 10px;
+}

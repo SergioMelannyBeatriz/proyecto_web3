@@ -1,0 +1,91 @@
+.products-section {
+  padding: 40px 20px;
+  width: 100vw;
+  background-color: #4b2e05; /* color café oscuro */
+  color: #fff; /* texto blanco para contraste */
+  position: relative;
+  z-index: 0;
+}
+
+.products-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Contenedor principal de cada producto: imagen y texto lado a lado */
+.product-item {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+/* Para alternar la imagen a la izquierda o derecha */
+.product-item.reverse {
+  flex-direction: row-reverse;
+}
+
+.product-description {
+  flex: 1;
+  color: #d2b48c; /* café con leche para el texto */
+}
+
+.product-description h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  font-family: "Dancing Script", cursive;
+  color: #f8b500; /* Amarillo cálido para el título */
+}
+
+.product-description p,
+.product-description ul {
+  color: #d2b48c; /* café con leche */
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px;
+}
+
+.product-description ul {
+  padding-left: 20px;
+  margin-bottom: 15px;
+}
+
+.product-description ul li {
+  margin-bottom: 6px;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 22px;
+  color: #f8b500;
+  font-family: "Montserrat", sans-serif;
+}
+
+.product-image {
+  flex: 1;
+}
+
+.product-image img {
+  width: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.product-image img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+/* Responsive: para pantallas chicas apilar */
+@media (max-width: 768px) {
+  .product-item,
+  .product-item.reverse {
+    flex-direction: column;
+  }
+
+  .product-image img {
+    width: 100%;
+    max-height: 300px;
+  }
+}

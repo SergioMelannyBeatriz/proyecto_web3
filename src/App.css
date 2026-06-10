@@ -1,0 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=Bilbo+Swash+Caps&family=Dancing+Script:wght@400;700&family=League+Script&family=Montserrat:wght@400;700&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif; /* Fuente base para el sitio */
+  background-color: #d7c1a8; /* un color café clarito */
+}
